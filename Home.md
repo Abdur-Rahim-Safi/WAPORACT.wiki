@@ -1,8 +1,13 @@
 $\frac{n!}{k!(n-k)!}$ 
 
-E = mc<sup>2</sup>
+![streams_white](https://user-images.githubusercontent.com/57115630/156159863-cf1d3c53-a499-40ac-8126-8b168329a8f4.jpg)
+
+**E = mc<sup>2</sup>**
 
 $\sum_{n=1}^{10} n^2$
+
+$$\sum_{n=1}^{10} n^2$$
+
 
 $$\sum_{n=1}^{10} n^2$$
 
@@ -18,3 +23,7 @@ $\frac{n!}{k!(n-k)!}$
 
 \frac{n!}{k!(n-k)!}
 
+
+***
+
+***
