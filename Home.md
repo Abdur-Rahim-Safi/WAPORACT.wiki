@@ -1,6 +1,17 @@
-$\frac{n!}{k!(n-k)!}$ 
+![formula](https://render.githubusercontent.com/render/math?math=e^{i \pi} = -1)
 
-![streams_white](https://user-images.githubusercontent.com/57115630/156159863-cf1d3c53-a499-40ac-8126-8b168329a8f4.jpg)
+<img src="https://render.githubusercontent.com/render/math?math=RET = \frac{AETI}{PET}">
+
+CWD
+
+
+<img src="https://render.githubusercontent.com/render/math?math=\sigma RET = CWD = PET - AETI">
+
+SUM 
+
+<img src="https://render.githubusercontent.com/render/math?math=\sum_{i=SOS}^{EOS} DMP_i * AOT">
+
+ 
 
 **E = mc<sup>2</sup>**
 
