@@ -1,3 +1,3 @@
-Welcome to the WAPORACT wiki!
+Display math:
 
-AETIcv = \frac{σ AETI}{AETImean}
+h<sub>&theta;</sub>(x) = &theta;<sub>o</sub> x + &theta;<sub>1</sub>x
